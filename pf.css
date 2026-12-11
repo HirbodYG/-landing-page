@@ -1,0 +1,17 @@
+.pf-top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin-bottom:40px}.pf-by{color:#D4AF6A;font-weight:700}.pf-lang{display:flex;gap:6px;background:#1A1A1E;padding:5px;border-radius:999px}.pf-lang button{font:inherit;font-size:15px;min-height:44px;padding:8px 18px;border:0;border-radius:999px;background:transparent;color:#C9C6BE;cursor:pointer}.pf-lang button.on{background:#F2F0EA;color:#0E0E10;font-weight:700}.pf-f{display:flex;flex-wrap:wrap;gap:10px;margin:-24px 0 28px}.pf-f span{border:1px solid #333;border-radius:999px;padding:6px 14px;font-size:15px;color:#DAD7CF}.pf-cta{display:inline-flex;align-items:center;min-height:52px;padding:14px 28px;border-radius:999px;background:#25D366;color:#0E0E10;font-weight:700;text-decoration:none;margin-bottom:48px}.pf-back{position:fixed;bottom:22px;inset-inline-end:20px;z-index:30;background:rgba(14,14,16,.85);color:#fff;padding:12px 18px;border-radius:999px;font-family:'Vazirmatn',sans-serif;font-size:14px;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+body.gal{background:#07070A}
+.pf-bg{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.pf-bg i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;mix-blend-mode:screen;animation:pfFloat 22s ease-in-out infinite alternate}
+.pf-bg i:nth-child(1){width:52vmax;height:52vmax;background:#D4AF6A;top:-18vmax;right:-12vmax}
+.pf-bg i:nth-child(2){width:44vmax;height:44vmax;background:#0F766E;bottom:-16vmax;left:-12vmax;animation-duration:28s}
+.pf-bg i:nth-child(3){width:34vmax;height:34vmax;background:#A02E50;top:38%;left:42%;opacity:.38;animation-duration:34s}
+@keyframes pfFloat{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-6vmax,5vmax) scale(1.12)}100%{transform:translate(5vmax,-4vmax) scale(.95)}}
+.pf-bg::before{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.13) 1px,transparent 1.2px);background-size:26px 26px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 30%,#000 30%,transparent 75%)}
+.pf-bg::after{content:'';position:absolute;inset:-50%;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.gw.pf{position:relative;z-index:1}
+.gw.pf h1{font-size:clamp(40px,7vw,88px);line-height:1.15;background:linear-gradient(180deg,#FFFFFF 30%,#CFC6B2);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gw.pf .pc{border:1px solid rgba(255,255,255,.12);box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.pf-f span{background:rgba(255,255,255,.05);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.pf-lang{background:rgba(255,255,255,.07)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+@media (prefers-reduced-motion:reduce){.pf-bg i{animation:none}}
+.pf-cta{gap:8px 12px;flex-wrap:wrap;justify-content:center}.pf-cta .num{unicode-bidi:isolate;white-space:nowrap;background:rgba(0,0,0,.14);padding:4px 12px;border-radius:999px}
