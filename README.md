@@ -75,7 +75,7 @@ Bu benim, **Hirbod Yaghoubi**'nin, landing page portfolyom. Buradaki tüm örnek
 
 ### Tech
 
-Plain HTML, CSS and JavaScript, no framework. Deployed on Vercel. Photos from [Pexels](https://www.pexels.com) (free license).
+Plain HTML, CSS and JavaScript, no framework. Deployed on Vercel.
 
 ```
 index.html     page shell
